@@ -1,0 +1,49 @@
+{
+  "data": [
+    {
+      "userId": "user_1",
+      "actionType": "recycle",
+      "amount": 25,
+      "location": "New York",
+      "timestamp": "2024-01-15T10:30:00Z",
+      "verified": true
+    },
+    {
+      "userId": "user_2",
+      "actionType": "public_transport",
+      "amount": 15,
+      "location": "London",
+      "timestamp": "2024-01-16T14:20:00Z",
+      "verified": true
+    },
+    {
+      "userId": "user_3",
+      "actionType": "plant_tree",
+      "amount": 50,
+      "location": "Berlin",
+      "timestamp": "2024-01-17T09:15:00Z",
+      "verified": false
+    },
+    {
+      "userId": "user_4",
+      "actionType": "renewable_energy",
+      "amount": 100,
+      "location": "Sydney",
+      "timestamp": "2024-01-18T16:45:00Z",
+      "verified": true
+    },
+    {
+      "userId": "user_5",
+      "actionType": "reduce_waste",
+      "amount": 30,
+      "location": "Tokyo",
+      "timestamp": "2024-01-19T11:20:00Z",
+      "verified": true
+    }
+  ],
+  "metadata": {
+    "totalRecords": 5,
+    "generatedAt": "2024-11-05T07:30:00Z",
+    "source": "mock_data_generator"
+  }
+}

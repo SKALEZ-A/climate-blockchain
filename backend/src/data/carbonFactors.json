@@ -1,0 +1,410 @@
+{
+  "transportation": {
+    "car_gasoline": {
+      "factor": 0.271,
+      "unit": "kg CO2/km",
+      "description": "Average gasoline car emissions per kilometer"
+    },
+    "car_diesel": {
+      "factor": 0.228,
+      "unit": "kg CO2/km",
+      "description": "Average diesel car emissions per kilometer"
+    },
+    "car_electric": {
+      "factor": 0.053,
+      "unit": "kg CO2/km",
+      "description": "Average electric car emissions per kilometer (including electricity generation)"
+    },
+    "bus": {
+      "factor": 0.089,
+      "unit": "kg CO2/km",
+      "description": "Average bus emissions per passenger kilometer"
+    },
+    "train": {
+      "factor": 0.041,
+      "unit": "kg CO2/km",
+      "description": "Average train emissions per passenger kilometer"
+    },
+    "subway": {
+      "factor": 0.028,
+      "unit": "kg CO2/km",
+      "description": "Average subway emissions per passenger kilometer"
+    },
+    "bicycle": {
+      "factor": 0,
+      "unit": "kg CO2/km",
+      "description": "Zero emissions for cycling"
+    },
+    "walking": {
+      "factor": 0,
+      "unit": "kg CO2/km",
+      "description": "Zero emissions for walking"
+    },
+    "motorcycle": {
+      "factor": 0.113,
+      "unit": "kg CO2/km",
+      "description": "Average motorcycle emissions per kilometer"
+    },
+    "scooter_electric": {
+      "factor": 0.015,
+      "unit": "kg CO2/km",
+      "description": "Average electric scooter emissions per kilometer"
+    },
+    "flight_short": {
+      "factor": 0.255,
+      "unit": "kg CO2/km",
+      "description": "Short-haul flight emissions per passenger kilometer (< 1500 km)"
+    },
+    "flight_medium": {
+      "factor": 0.156,
+      "unit": "kg CO2/km",
+      "description": "Medium-haul flight emissions per passenger kilometer (1500-4000 km)"
+    },
+    "flight_long": {
+      "factor": 0.150,
+      "unit": "kg CO2/km",
+      "description": "Long-haul flight emissions per passenger kilometer (> 4000 km)"
+    }
+  },
+  "energy": {
+    "electricity_coal": {
+      "factor": 0.820,
+      "unit": "kg CO2/kWh",
+      "description": "Coal-fired electricity generation emissions"
+    },
+    "electricity_natural_gas": {
+      "factor": 0.490,
+      "unit": "kg CO2/kWh",
+      "description": "Natural gas electricity generation emissions"
+    },
+    "electricity_oil": {
+      "factor": 0.733,
+      "unit": "kg CO2/kWh",
+      "description": "Oil-fired electricity generation emissions"
+    },
+    "electricity_nuclear": {
+      "factor": 0.012,
+      "unit": "kg CO2/kWh",
+      "description": "Nuclear electricity generation emissions (lifecycle)"
+    },
+    "electricity_hydro": {
+      "factor": 0.024,
+      "unit": "kg CO2/kWh",
+      "description": "Hydroelectric generation emissions (lifecycle)"
+    },
+    "electricity_wind": {
+      "factor": 0.011,
+      "unit": "kg CO2/kWh",
+      "description": "Wind electricity generation emissions (lifecycle)"
+    },
+    "electricity_solar": {
+      "factor": 0.048,
+      "unit": "kg CO2/kWh",
+      "description": "Solar electricity generation emissions (lifecycle)"
+    },
+    "electricity_geothermal": {
+      "factor": 0.038,
+      "unit": "kg CO2/kWh",
+      "description": "Geothermal electricity generation emissions"
+    },
+    "electricity_biomass": {
+      "factor": 0.230,
+      "unit": "kg CO2/kWh",
+      "description": "Biomass electricity generation emissions"
+    },
+    "heating_natural_gas": {
+      "factor": 0.185,
+      "unit": "kg CO2/kWh",
+      "description": "Natural gas heating emissions"
+    },
+    "heating_oil": {
+      "factor": 0.247,
+      "unit": "kg CO2/kWh",
+      "description": "Heating oil emissions"
+    },
+    "heating_electric": {
+      "factor": 0.490,
+      "unit": "kg CO2/kWh",
+      "description": "Electric heating emissions (grid average)"
+    },
+    "heating_heat_pump": {
+      "factor": 0.147,
+      "unit": "kg CO2/kWh",
+      "description": "Heat pump heating emissions"
+    }
+  },
+  "food": {
+    "beef": {
+      "factor": 27.0,
+      "unit": "kg CO2/kg",
+      "description": "Beef production emissions per kilogram"
+    },
+    "lamb": {
+      "factor": 39.2,
+      "unit": "kg CO2/kg",
+      "description": "Lamb production emissions per kilogram"
+    },
+    "pork": {
+      "factor": 12.1,
+      "unit": "kg CO2/kg",
+      "description": "Pork production emissions per kilogram"
+    },
+    "chicken": {
+      "factor": 6.9,
+      "unit": "kg CO2/kg",
+      "description": "Chicken production emissions per kilogram"
+    },
+    "fish_farmed": {
+      "factor": 5.1,
+      "unit": "kg CO2/kg",
+      "description": "Farmed fish production emissions per kilogram"
+    },
+    "fish_wild": {
+      "factor": 2.9,
+      "unit": "kg CO2/kg",
+      "description": "Wild-caught fish emissions per kilogram"
+    },
+    "eggs": {
+      "factor": 4.8,
+      "unit": "kg CO2/kg",
+      "description": "Egg production emissions per kilogram"
+    },
+    "milk": {
+      "factor": 1.9,
+      "unit": "kg CO2/liter",
+      "description": "Milk production emissions per liter"
+    },
+    "cheese": {
+      "factor": 13.5,
+      "unit": "kg CO2/kg",
+      "description": "Cheese production emissions per kilogram"
+    },
+    "rice": {
+      "factor": 2.7,
+      "unit": "kg CO2/kg",
+      "description": "Rice production emissions per kilogram"
+    },
+    "wheat": {
+      "factor": 1.4,
+      "unit": "kg CO2/kg",
+      "description": "Wheat production emissions per kilogram"
+    },
+    "vegetables": {
+      "factor": 0.4,
+      "unit": "kg CO2/kg",
+      "description": "Average vegetable production emissions per kilogram"
+    },
+    "fruits": {
+      "factor": 0.7,
+      "unit": "kg CO2/kg",
+      "description": "Average fruit production emissions per kilogram"
+    },
+    "nuts": {
+      "factor": 2.3,
+      "unit": "kg CO2/kg",
+      "description": "Nut production emissions per kilogram"
+    },
+    "tofu": {
+      "factor": 2.0,
+      "unit": "kg CO2/kg",
+      "description": "Tofu production emissions per kilogram"
+    },
+    "beans": {
+      "factor": 0.9,
+      "unit": "kg CO2/kg",
+      "description": "Bean production emissions per kilogram"
+    }
+  },
+  "waste": {
+    "landfill_general": {
+      "factor": 0.5,
+      "unit": "kg CO2/kg",
+      "description": "General waste to landfill emissions per kilogram"
+    },
+    "landfill_organic": {
+      "factor": 1.2,
+      "unit": "kg CO2/kg",
+      "description": "Organic waste to landfill emissions per kilogram (methane)"
+    },
+    "incineration": {
+      "factor": 0.7,
+      "unit": "kg CO2/kg",
+      "description": "Waste incineration emissions per kilogram"
+    },
+    "recycling_paper": {
+      "factor": -0.8,
+      "unit": "kg CO2/kg",
+      "description": "Paper recycling carbon savings per kilogram"
+    },
+    "recycling_plastic": {
+      "factor": -1.5,
+      "unit": "kg CO2/kg",
+      "description": "Plastic recycling carbon savings per kilogram"
+    },
+    "recycling_glass": {
+      "factor": -0.3,
+      "unit": "kg CO2/kg",
+      "description": "Glass recycling carbon savings per kilogram"
+    },
+    "recycling_metal": {
+      "factor": -2.5,
+      "unit": "kg CO2/kg",
+      "description": "Metal recycling carbon savings per kilogram"
+    },
+    "composting": {
+      "factor": -0.5,
+      "unit": "kg CO2/kg",
+      "description": "Composting carbon savings per kilogram"
+    }
+  },
+  "materials": {
+    "concrete": {
+      "factor": 0.93,
+      "unit": "kg CO2/kg",
+      "description": "Concrete production emissions per kilogram"
+    },
+    "steel": {
+      "factor": 1.85,
+      "unit": "kg CO2/kg",
+      "description": "Steel production emissions per kilogram"
+    },
+    "aluminum": {
+      "factor": 8.24,
+      "unit": "kg CO2/kg",
+      "description": "Aluminum production emissions per kilogram"
+    },
+    "plastic": {
+      "factor": 3.5,
+      "unit": "kg CO2/kg",
+      "description": "Plastic production emissions per kilogram"
+    },
+    "glass": {
+      "factor": 0.85,
+      "unit": "kg CO2/kg",
+      "description": "Glass production emissions per kilogram"
+    },
+    "paper": {
+      "factor": 1.3,
+      "unit": "kg CO2/kg",
+      "description": "Paper production emissions per kilogram"
+    },
+    "wood": {
+      "factor": -1.8,
+      "unit": "kg CO2/kg",
+      "description": "Wood carbon sequestration per kilogram"
+    },
+    "brick": {
+      "factor": 0.24,
+      "unit": "kg CO2/kg",
+      "description": "Brick production emissions per kilogram"
+    }
+  },
+  "water": {
+    "tap_water": {
+      "factor": 0.0003,
+      "unit": "kg CO2/liter",
+      "description": "Tap water treatment and distribution emissions per liter"
+    },
+    "bottled_water": {
+      "factor": 0.161,
+      "unit": "kg CO2/liter",
+      "description": "Bottled water production and transport emissions per liter"
+    },
+    "wastewater_treatment": {
+      "factor": 0.0007,
+      "unit": "kg CO2/liter",
+      "description": "Wastewater treatment emissions per liter"
+    },
+    "desalination": {
+      "factor": 0.004,
+      "unit": "kg CO2/liter",
+      "description": "Desalination process emissions per liter"
+    }
+  },
+  "forestry": {
+    "tree_planting_temperate": {
+      "factor": -21.0,
+      "unit": "kg CO2/tree/year",
+      "description": "Average CO2 sequestration per temperate tree per year"
+    },
+    "tree_planting_tropical": {
+      "factor": -50.0,
+      "unit": "kg CO2/tree/year",
+      "description": "Average CO2 sequestration per tropical tree per year"
+    },
+    "deforestation": {
+      "factor": 1000.0,
+      "unit": "kg CO2/hectare",
+      "description": "CO2 emissions from deforestation per hectare"
+    },
+    "reforestation": {
+      "factor": -5000.0,
+      "unit": "kg CO2/hectare/year",
+      "description": "CO2 sequestration from reforestation per hectare per year"
+    }
+  },
+  "agriculture": {
+    "fertilizer_nitrogen": {
+      "factor": 5.87,
+      "unit": "kg CO2/kg",
+      "description": "Nitrogen fertilizer production emissions per kilogram"
+    },
+    "fertilizer_phosphate": {
+      "factor": 1.2,
+      "unit": "kg CO2/kg",
+      "description": "Phosphate fertilizer production emissions per kilogram"
+    },
+    "pesticide": {
+      "factor": 10.0,
+      "unit": "kg CO2/kg",
+      "description": "Pesticide production emissions per kilogram"
+    },
+    "irrigation": {
+      "factor": 0.5,
+      "unit": "kg CO2/m3",
+      "description": "Irrigation water pumping emissions per cubic meter"
+    },
+    "tractor_diesel": {
+      "factor": 2.68,
+      "unit": "kg CO2/liter",
+      "description": "Diesel tractor fuel emissions per liter"
+    }
+  },
+  "digital": {
+    "email": {
+      "factor": 0.004,
+      "unit": "kg CO2/email",
+      "description": "Average email emissions"
+    },
+    "email_attachment": {
+      "factor": 0.05,
+      "unit": "kg CO2/email",
+      "description": "Email with large attachment emissions"
+    },
+    "video_streaming_sd": {
+      "factor": 0.055,
+      "unit": "kg CO2/hour",
+      "description": "Standard definition video streaming emissions per hour"
+    },
+    "video_streaming_hd": {
+      "factor": 0.22,
+      "unit": "kg CO2/hour",
+      "description": "High definition video streaming emissions per hour"
+    },
+    "video_streaming_4k": {
+      "factor": 0.44,
+      "unit": "kg CO2/hour",
+      "description": "4K video streaming emissions per hour"
+    },
+    "cloud_storage": {
+      "factor": 0.2,
+      "unit": "kg CO2/GB/year",
+      "description": "Cloud storage emissions per gigabyte per year"
+    },
+    "data_center": {
+      "factor": 0.5,
+      "unit": "kg CO2/kWh",
+      "description": "Data center electricity emissions per kWh"
+    }
+  }
+}

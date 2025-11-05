@@ -1,0 +1,49 @@
+{
+  "data": [
+    {
+      "id": 1,
+      "type": "reforestation",
+      "location": "Amazon Rainforest",
+      "carbonOffset": 500,
+      "date": "2024-01-15",
+      "verified": true
+    },
+    {
+      "id": 2,
+      "type": "renewable_energy",
+      "location": "Solar Farm, California",
+      "carbonOffset": 1200,
+      "date": "2024-02-20",
+      "verified": true
+    },
+    {
+      "id": 3,
+      "type": "ocean_cleanup",
+      "location": "Pacific Ocean",
+      "carbonOffset": 800,
+      "date": "2024-03-10",
+      "verified": false
+    },
+    {
+      "id": 4,
+      "type": "carbon_capture",
+      "location": "Industrial Plant, Texas",
+      "carbonOffset": 1500,
+      "date": "2024-04-05",
+      "verified": true
+    },
+    {
+      "id": 5,
+      "type": "waste_reduction",
+      "location": "Urban Recycling Center",
+      "carbonOffset": 300,
+      "date": "2024-05-12",
+      "verified": true
+    }
+  ],
+  "metadata": {
+    "totalRecords": 5,
+    "generatedAt": "2024-11-05T07:30:00Z",
+    "source": "mock_data_generator"
+  }
+}
